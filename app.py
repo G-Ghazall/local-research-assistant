@@ -15,7 +15,7 @@ TASK_OPTIONS = {'Auto': '', 'Answer a question': 'answer_question', 'Summarize a
                 'Summarize selected documents': 'summarize_document', 'Compare information': 'compare_information',
                 'Find information': 'find_information'}
 
-st.set_page_config(page_title='Research assistant', page_icon='📚', layout='wide')
+st.set_page_config(page_title='Secure Chat', page_icon='📚', layout='wide')
 ss = st.session_state
 
 # ---------------------------------------------------------------- session state
@@ -115,7 +115,7 @@ def source_cards(result):
 
 # ---------------------------------------------------------------- index
 settings.DATA_DIR.mkdir(parents=True, exist_ok=True)
-st.title('Research assistant')
+st.title('Secure Chat')
 st.caption('Your documents, search index and models run locally on this computer.')
 try:
     store = get_store()
